@@ -1,0 +1,46 @@
+# Python / Backend
+backend/.venv/
+backend/__pycache__/
+**/__pycache__/
+*.py[cod]
+backend/roadguard.db
+backend/roadguard.db-*
+backend/.env
+backend/.env.*
+!backend/.env.example
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/models/*.pt
+backend/models/*.onnx
+!backend/models/.gitkeep
+
+# Secrets & Firebase Service Account Credentials
+.env
+.env.*
+!.env.example
+*firebase-adminsdk*.json
+*service-account*.json
+*.pem
+*.key
+*.p12
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+frontend/.vite/
+*.tsbuildinfo
+
+# Assignment artifacts & evidence (large binary docs/screenshots)
+RoadGuard_AI_Assignment/
+RoadGuard_AI_Assignment_Evidence/
+
+# Local security audit report (remove this line if committing to a private repo)
+ROADGUARD_AI_SECURITY_AUDIT_REPORT.md
+
+# OS / Editors
+.DS_Store
+Thumbs.db
+.vscode/

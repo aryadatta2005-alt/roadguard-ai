@@ -1,0 +1,16 @@
+# RoadGuard AI Backend
+# Python 3.12+ | FastAPI | SQLAlchemy | Pydantic
+fastapi>=0.115.0,<1.0.0
+uvicorn[standard]>=0.32.0,<1.0.0
+pydantic>=2.9.0,<3.0.0
+pydantic-settings>=2.6.0,<3.0.0
+python-dotenv>=1.0.1,<2.0.0
+sqlalchemy>=2.0.35,<3.0.0
+python-multipart>=0.0.12,<1.0.0
+
+# Phase 3 Computer Vision inference (YOLO + OpenCV + PyTorch runtime)
+ultralytics>=8.3.0
+
+# Phase 7 Authentication & Security
+firebase-admin>=6.6.0,<7.0.0
+redis>=5.2.0,<8.0.0
